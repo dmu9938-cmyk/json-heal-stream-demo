@@ -8,3 +8,5 @@ Minimal Node.js demo showing incremental parsing of partial streaming JSON paylo
 npm install
 npm start
 ```
+
+Requires Node.js 20+ and Git.

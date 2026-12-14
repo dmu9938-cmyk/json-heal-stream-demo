@@ -1,4 +1,4 @@
-import { parseHealedJson } from "json-heal";
+import { parseHealedJson } from "@dmu9938-cmyk/json-heal";
 
 const chunks = [
   '{"summary": "Deploying',

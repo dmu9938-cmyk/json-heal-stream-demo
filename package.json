@@ -7,7 +7,11 @@
     "start": "node demo.mjs"
   },
   "dependencies": {
-    "json-heal": "^0.1.0"
+    "@dmu9938-cmyk/json-heal": "github:dmu9938-cmyk/json-heal"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
 }
